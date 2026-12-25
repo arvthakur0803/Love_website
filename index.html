@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Story of Us ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #250414, #650d35, #b52c5e);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    color: #ffb6ce;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 32px;
+    color: #ffc2d6;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff6b9a;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 12px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ff397b;
+}
+
+.card {
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 22px;
+    max-width: 700px;
+    width: 100%;
+    margin: 20px auto;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp 7s linear infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    20% { opacity: 0.8; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.timeline {
+    border-left: 3px solid #ff8eae;
+    padding-left: 25px;
+    text-align: left;
+    max-width: 650px;
+}
+
+.event {
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.event::before {
+    content: "❤️";
+    position: absolute;
+    left: -39px;
+    top: 0;
+}
+
+.event h3 {
+    color: #ffb6ce;
+    margin-bottom: 8px;
+}
+
+.proposal {
+    background: linear-gradient(135deg, #9d174d, #e83e75);
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    padding: 25px;
+    color: #ffc2d6;
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<section>
+    <div style="font-size:65px">❤️</div>
+
+    <h1>A Little Story of Us</h1>
+
+    <p>
+        Kuch kahaniyan special hoti hain...
+        aur kuch log hamesha dil ke kareeb rehte hain.
+    </p>
+
+    <br>
+
+    <button onclick="scrollToStory()">
+        Open My Little Surprise ❤️
+    </button>
+
+    <p style="margin-top:25px;color:#ffb6ce">
+        Made with love by Thakur Sahab
+    </p>
+</section>
+
+
+<!-- OUR STORY -->
+<section id="story">
+    <h2>Our Little Journey ✨</h2>
+
+    <p>
+        Ek chhoti si mulaqat se shuru hui thi ye kahani...
+        pata nahi tha ki ek din itni special ban jayegi.
+    </p>
+
+    <div class="card">
+        <div class="timeline">
+
+            <div class="event">
+                <h3>Class 4th – 5th 🌸</h3>
+                <p>
+                    Yahin pehli baar hum mile the.
+                    Shayad tab humein pata bhi nahi tha
+                    ki ye mulaqat itni yaadgar banegi.
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>Class 6th ❤️</h3>
+                <p>
+                    Mujhe tumse feelings hone lagi thi.
+                    Lekin tab ye baat sirf mere dil mein thi.
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>Class 10th 💌</h3>
+                <p>
+                    Hamari baat shuru hui.
+                    Kuch 20-22 din ki baatein...
+                    lekin mere liye special thi.
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>Class 12th 🌷</h3>
+                <p>
+                    Phir se baatein shuru hui.
+                    Aur tumhara mera birthday wish karna
+                    mujhe aaj bhi yaad hai.
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>School to College 🎓</h3>
+                <p>
+                    School complete hua, hum college aaye.
+                    Kuch waqt phir baatein hui,
+                    phir ek baar khamoshi aa gayi.
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>And Today... 💗</h3>
+                <p>
+                    Ab tumhara message phir se aaya hai.
+                    Aur is baar main apne dil ki baat
+                    tumse kehna chahta hoon.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SPECIAL MESSAGE -->
+<section>
+    <h2>Ek Baat Kehni Thi... 💗</h2>
+
+    <div class="card">
+        <p>
+            Mera Baccha,
+
+            <br><br>
+
+            Pata nahi hamari kahani ka future kya hoga,
+            lekin tum meri life ki ek bahut special
+            memory ho.
+
+            <br><br>
+
+            Itne saalon mein bahut kuch badla,
+            school badla, college aaya,
+            waqt badla...
+
+            <br><br>
+
+            Lekin ek baat hai jo main aaj bhi
+            tumhe batana chahta hoon.
+
+            <br><br>
+
+            Main tumhe apni life mein ek special
+            jagah dena chahta hoon.
+        </p>
+    </div>
+</section>
+
+
+<!-- PROPOSAL -->
+<section class="proposal">
+    <h1>One Last Question ❤️</h1>
+
+    <div class="card">
+        <p style="font-size:23px">
+            Mera Baccha...
+            <br><br>
+            Kya tum meri is kahani ka
+            agla chapter banna chahogi?
+        </p>
+
+        <br>
+
+        <button onclick="sayYes()">
+            Yes ❤️
+        </button>
+
+        <button onclick="sayLater()">
+            Mujhe Thoda Time Chahiye 🌸
+        </button>
+
+        <h2 id="answer" style="margin-top:30px"></h2>
+
+        <p id="message"></p>
+    </div>
+</section>
+
+
+<footer>
+    Made with ❤️ by Thakur Sahab (Arnav)
+    <br>
+    A story written from the heart.
+</footer>
+
+
+<script>
+
+function scrollToStory() {
+    document.getElementById("story")
+    .scrollIntoView({behavior:"smooth"});
+}
+
+function sayYes() {
+    document.getElementById("answer").innerHTML =
+    "You Made My Day! ❤️";
+
+    document.getElementById("message").innerHTML =
+    "Thank you, Mera Baccha! Chalo ek nayi aur beautiful journey ki shuruaat karte hain. ❤️";
+
+    createHearts();
+}
+
+function sayLater() {
+    document.getElementById("answer").innerHTML =
+    "It's Okay 🌸";
+
+    document.getElementById("message").innerHTML =
+    "Take your time. Tumhari feelings aur decision mere liye important hain. ❤️";
+}
+
+function createHearts() {
+    for(let i=0; i<30; i++) {
+        let heart = document.createElement("div");
+
+        heart.innerHTML = "❤️";
+        heart.className = "heart";
+
+        heart.style.left = Math.random()*100 + "vw";
+        heart.style.animationDelay = Math.random()*3 + "s";
+        heart.style.fontSize = "25px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 8000);
+    }
+}
+
+// Floating hearts in background
+setInterval(() => {
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "💕";
+    heart.className = "heart";
+    heart.style.left = Math.random()*100 + "vw";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}, 800);
+
+</script>
+
+</body>
+</html>
