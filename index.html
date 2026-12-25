@@ -299,17 +299,20 @@ footer {
     A story written from the heart.
 </footer>
 
-
 <script>
 
+// WhatsApp Number
+const myWhatsApp = "919761363686";
+
+// Scroll Function
 function scrollToStory() {
     document.getElementById("story")
     .scrollIntoView({behavior:"smooth"});
 }
-    <script>
-const myWhatsApp = "919761363686";
 
+// YES Button
 function sayYes() {
+
     document.getElementById("answer").innerHTML =
     "You Made My Day! ❤️";
 
@@ -318,7 +321,7 @@ function sayYes() {
 
     createHearts();
 
-    const text = "❤️ She Said YES! ❤️;
+    const text = "❤️ She Said YES! ❤️\nTumne meri proposal website par YES choose kiya hai.";
 
     const url = "https://wa.me/" + myWhatsApp +
     "?text=" + encodeURIComponent(text);
@@ -326,7 +329,9 @@ function sayYes() {
     window.open(url, "_blank");
 }
 
+// TIME BUTTON
 function sayLater() {
+
     document.getElementById("answer").innerHTML =
     "It's Okay 🌸";
 
@@ -340,11 +345,12 @@ function sayLater() {
 
     window.open(url, "_blank");
 }
-</script>
 
-
+// Floating Hearts Function
 function createHearts() {
-    for(let i=0; i<30; i++) {
+
+    for(let i = 0; i < 30; i++) {
+
         let heart = document.createElement("div");
 
         heart.innerHTML = "❤️";
@@ -360,8 +366,9 @@ function createHearts() {
     }
 }
 
-// Floating hearts in background
+// Background Floating Hearts
 setInterval(() => {
+
     let heart = document.createElement("div");
 
     heart.innerHTML = "💕";
@@ -371,9 +378,19 @@ setInterval(() => {
     document.body.appendChild(heart);
 
     setTimeout(() => heart.remove(), 7000);
+
 }, 800);
 
 </script>
-
 </body>
 </html>
+
+
+
+   
+
+
+
+
+
+       
