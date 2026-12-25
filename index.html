@@ -298,7 +298,6 @@ footer {
     <br>
     A story written from the heart.
 </footer>
-
 <script>
 
 // WhatsApp Number
@@ -317,11 +316,11 @@ function sayYes() {
     "You Made My Day! ❤️";
 
     document.getElementById("message").innerHTML =
-    "Thank you, Mera Baccha! Chalo ek nayi aur beautiful journey ki shuruaat karte hain. ❤️";
+    "Thank you, Mera Baccha! Chalo ek nayi journey ki shuruaat karte hain. ❤️";
 
     createHearts();
 
-    const text = "❤️ She Said YES! ❤️\nTumne meri proposal website par YES choose kiya hai.";
+    const text = "She Said YES! ❤️";
 
     const url = "https://wa.me/" + myWhatsApp +
     "?text=" + encodeURIComponent(text);
@@ -329,7 +328,7 @@ function sayYes() {
     window.open(url, "_blank");
 }
 
-// TIME BUTTON
+// TIME Button
 function sayLater() {
 
     document.getElementById("answer").innerHTML =
@@ -338,7 +337,7 @@ function sayLater() {
     document.getElementById("message").innerHTML =
     "Take your time. Tumhari feelings aur decision mere liye important hain. ❤️";
 
-    const text = "🌸 She Needs Some Time!\nMaine proposal website par Mujhe Thoda Time Chahiye choose kiya hai.";
+    const text = "She needs some time! 🌸";
 
     const url = "https://wa.me/" + myWhatsApp +
     "?text=" + encodeURIComponent(text);
@@ -346,7 +345,7 @@ function sayLater() {
     window.open(url, "_blank");
 }
 
-// Floating Hearts Function
+// Floating Hearts
 function createHearts() {
 
     for(let i = 0; i < 30; i++) {
@@ -355,7 +354,6 @@ function createHearts() {
 
         heart.innerHTML = "❤️";
         heart.className = "heart";
-
         heart.style.left = Math.random()*100 + "vw";
         heart.style.animationDelay = Math.random()*3 + "s";
         heart.style.fontSize = "25px";
@@ -366,7 +364,7 @@ function createHearts() {
     }
 }
 
-// Background Floating Hearts
+// Background Hearts
 setInterval(() => {
 
     let heart = document.createElement("div");
@@ -382,15 +380,6 @@ setInterval(() => {
 }, 800);
 
 </script>
+
 </body>
 </html>
-
-
-
-   
-
-
-
-
-
-       
