@@ -306,6 +306,7 @@ function scrollToStory() {
     document.getElementById("story")
     .scrollIntoView({behavior:"smooth"});
 }
+const myWhatsApp = "919761363686";
 
 function sayYes() {
     document.getElementById("answer").innerHTML =
@@ -315,6 +316,13 @@ function sayYes() {
     "Thank you, Mera Baccha! Chalo ek nayi aur beautiful journey ki shuruaat karte hain. ❤️";
 
     createHearts();
+
+    const text = "❤️ She Said YES! ❤️;
+
+    const url = "https://wa.me/" + myWhatsApp +
+    "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
 }
 
 function sayLater() {
@@ -323,7 +331,16 @@ function sayLater() {
 
     document.getElementById("message").innerHTML =
     "Take your time. Tumhari feelings aur decision mere liye important hain. ❤️";
+
+    const text = "🌸 She Needs Some Time!\nMaine proposal website par Mujhe Thoda Time Chahiye choose kiya hai.";
+
+    const url = "https://wa.me/" + myWhatsApp +
+    "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
 }
+
+
 
 function createHearts() {
     for(let i=0; i<30; i++) {
