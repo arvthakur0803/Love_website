@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,10 +32,10 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
 .proposal{background:linear-gradient(135deg,#6d1244aa,#c52d6aaa)}
 .answer{min-height:35px;margin-top:20px;color:#ffd0e1}
 
-
 .date-gate{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at center,#74204f 0,#210719 72%);text-align:center}
 .date-panel{width:min(520px,100%);padding:38px 25px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 22px 70px #0007}
-.date-panel input{width:min(300px,100%);padding:14px 16px;margin:18px 0 8px;border:1px solid #ffffff70;border-radius:12px;background:#ffffffee;color:#321326;font-size:1rem}
+.date-panel input{display:block;width:min(340px,100%);min-height:52px;padding:14px 16px;margin:18px auto 12px;border:1px solid #ffffff70;border-radius:12px;background:#ffffffee;color:#321326;font-size:16px;touch-action:manipulation}
+.date-panel button{min-height:48px;touch-action:manipulation;position:relative;z-index:31}
 .date-error{min-height:24px;color:#ffd0e1;font:600 .95rem Arial,sans-serif;margin-top:8px}
 .date-gate.hide{display:none}
 
@@ -43,7 +44,8 @@ button:focus-visible{outline:3px solid white;outline-offset:4px}
 .start-panel{width:min(520px,100%);padding:38px 25px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 22px 70px #0007}
 .start-panel .start-heart{font-size:76px;animation:heartBeat 1.7s ease-in-out infinite}
 .start-panel p{margin:0 auto 20px}
-\n.musicbar{position:fixed;right:15px;bottom:15px;z-index:5;background:#2a0b24dd;border:1px solid #ffffff38;border-radius:18px;padding:10px 13px;backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;font:13px Arial,sans-serif}
+
+.musicbar{position:fixed;right:15px;bottom:15px;z-index:5;background:#2a0b24dd;border:1px solid #ffffff38;border-radius:18px;padding:10px 13px;backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;font:13px Arial,sans-serif}
 .musicbar button{margin:0;padding:9px 13px;font-size:13px}
 .float{position:fixed;bottom:-40px;z-index:-1;pointer-events:none;animation:rise linear forwards;opacity:.75}
 @keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
@@ -53,12 +55,10 @@ footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
 </style>
 </head>
 <body>
-<!-- Put your own audio file beside this HTML file and name it song.mp3,
-     or change the src below to your file name. -->
+
 <audio id="bgMusic" loop preload="auto">
   <source src="song.mp3" type="audio/mpeg">
 </audio>
-
 
 <div class="date-gate" id="dateGate">
   <div class="date-panel">
@@ -66,8 +66,11 @@ footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
     <div class="eyebrow">A little memory check</div>
     <h1 style="font-size:clamp(2rem,6vw,3rem)">When Was the First Proposal?</h1>
     <p>Enter the date of the first proposal to continue. 💌</p>
-    <input id="proposalDate" type="text" inputmode="tet" autocomplete="off" placeholder="DD/MM/YYYY (e.g. 01/01/2026)" aria-label="Date of first proposal">
-    <div><button id="checkDateBtn" type="button">Continue ❤️</button></div>
+    <input id="proposalDate" type="text" inputmode="text"
+      autocomplete="off" autocapitalize="off" spellcheck="false"
+      maxlength="10" placeholder="Enter date: 01/01/2026"
+      aria-label="Date of first proposal">
+    <button id="checkDateBtn" type="button">Continue ❤️</button>
     <p class="date-error" id="dateError" role="alert" aria-live="polite"></p>
   </div>
 </div>
@@ -81,7 +84,8 @@ footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
     <button id="enterBtn" type="button">Open Surprise &amp; Play Music ❤️</button>
   </div>
 </div>
-\n<section id="home">
+
+<section id="home">
   <div class="eyebrow">A small surprise, made with care</div>
   <div class="hero-heart" aria-hidden="true">💗</div>
   <h1>A Little Story<br>of Us</h1>
@@ -100,8 +104,7 @@ footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
       <div class="event"><h3>Class 6th ❤️</h3><p>Mujhe tum achhii lagne lagi thi, lekin ye baat tab sirf mere dil mein thi.</p></div>
       <div class="event"><h3>Class 10th 💌</h3><p>Hamari baat shuru hui. Woh 20-22 din ke bate bhi mere liye khaas yaadein ban gaye. Mene tum se pahli bar apne dil ke baat kahi </p></div>
       <div class="event"><h3>Class 12th 🌷</h3><p>Phir se baatein hui, aur tumhara birthday wish karna mujhe aaj bhi yaad hai. Or tumari baate aaj bhi bhot yad aati hai </p></div>
-      <div class="event"><h3>School to College 🎓</h3><p>Waqt badla, school khatam hua, college aaya.  College Start hone ke Kucch dino ke bad fir kuch humare bicch misunderstanding huye fir tumne baate karna band kar dya . Mene to soccha tha bass humari Story per yhi Full Stop(.) lag gya but aab tumara dubara message dek kar bhot Khushi huye </p></div>
-
+      <div class="event"><h3>School to College 🎓</h3><p>Waqt badla, school khatam hua, college aaya. College Start hone ke Kucch dino ke bad fir kuch humare bicch misunderstanding huye fir tumne baate karna band kar dya. Mene to soccha tha bass humari Story per yhi Full Stop(.) lag gya but aab tumara dubara message dek kar bhot Khushi huye</p></div>
     </div>
   </div>
 </section>
@@ -131,7 +134,7 @@ footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
   </div>
 </section>
 
-<footer>Made with ❤️ by Arnav  · A little story, shared respectfully.</footer>
+<footer>Made with ❤️ by Arnav · A little story, shared respectfully.</footer>
 
 <div class="musicbar">
   <span id="musicStatus">Music ready</span>
@@ -153,18 +156,20 @@ async function playMusic(){
     musicToggle.textContent = 'Play music ♪';
   }
 }
+
 function pauseMusic(){
   audio.pause();
   musicStatus.textContent = 'Music paused';
   musicToggle.textContent = 'Play music ♪';
 }
+
 musicToggle.addEventListener('click', () => audio.paused ? playMusic() : pauseMusic());
 
 document.getElementById('enterBtn').addEventListener('click', async () => {
   const startScreen = document.getElementById('startScreen');
   try {
     audio.currentTime = 0;
-    await audio.play(); // Called directly from the visitor's click for Chrome permission.
+    await audio.play();
     musicStatus.textContent = 'Now playing ♪';
     musicToggle.textContent = 'Pause music';
   } catch (error) {
@@ -175,9 +180,7 @@ document.getElementById('enterBtn').addEventListener('click', async () => {
   startScreen.classList.add('hide');
 });
 
-
 document.getElementById('openStory').addEventListener('click', () => {
-  // Browsers generally require a user gesture before audible music can play.
   playMusic();
   document.getElementById('story').scrollIntoView({behavior:'smooth'});
 });
@@ -202,18 +205,20 @@ document.getElementById('yesBtn').addEventListener('click',()=>{
   addHearts(35);
   sendWhatsAppResponse('Yes ❤️');
 });
+
 document.getElementById('laterBtn').addEventListener('click',()=>{
   document.getElementById('answer').textContent='Of course 🌸';
   document.getElementById('message').textContent='Take all the time you need. Your comfort and decision matter, and there is no pressure.';
   sendWhatsAppResponse('Mujhe Thoda Time Chahiye 🌸');
 });
 
-// First proposal date check. The correct date is 27 August 2024.
+// Correct date: 27/08/2024
 document.getElementById('checkDateBtn').addEventListener('click', () => {
   const enteredDate = document.getElementById('proposalDate').value.trim();
   const error = document.getElementById('dateError');
+  const cleanDate = enteredDate.replace(/\D/g, '');
 
-  if (enteredDate === '27/08/2024' || enteredDate === '27-08-2024') {
+  if (cleanDate === '27082024') {
     error.textContent = '';
     document.getElementById('dateGate').classList.add('hide');
   } else {
@@ -221,15 +226,21 @@ document.getElementById('checkDateBtn').addEventListener('click', () => {
   }
 });
 
-// Opens WhatsApp with the selected response already typed.
-// The recipient still needs to press Send in WhatsApp.
+document.getElementById('proposalDate').addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    document.getElementById('checkDateBtn').click();
+  }
+});
+
+// WhatsApp opens with a pre-filled message.
+// The recipient must press Send manually.
 function sendWhatsAppResponse(response) {
   const phoneNumber = '919761363686';
   const message = 'Her response on the website: ' + response;
   const whatsappUrl = 'https://wa.me/' + phoneNumber + '?text=' + encodeURIComponent(message);
   window.open(whatsappUrl, '_blank');
 }
-
 </script>
 </body>
 </html>
