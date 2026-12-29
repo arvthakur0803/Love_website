@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24051d">
+<title>A Little Story of Us ❤️</title>
+<style>
+:root{--pink:#ff8eb8;--rose:#ff4f91;--glass:rgba(255,255,255,.105)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 15% 15%,#75204d 0,transparent 38%),radial-gradient(ellipse at 85% 75%,#6d1749 0,transparent 40%),linear-gradient(135deg,#130515,#320923 55%,#17051e);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:36px 36px;z-index:-1}
+section{min-height:100svh;padding:90px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;isolation:isolate}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.08;color:#ffd1e2;text-shadow:0 0 25px #ff4f9166;margin:20px 0}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);color:#ffc0d7;margin-bottom:22px}
+p{font-size:clamp(1rem,2vw,1.15rem);line-height:1.85;max-width:680px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#ffc0d7;font:600 .75rem Arial,sans-serif}
+.glass{width:min(720px,100%);padding:clamp(24px,5vw,42px);margin:25px auto;background:var(--glass);border:1px solid #ffffff35;border-radius:28px;box-shadow:0 22px 70px #0005,inset 0 1px #ffffff30;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+button{border:1px solid #ffffff45;border-radius:999px;padding:15px 25px;margin:10px;background:linear-gradient(135deg,#ff8db6,#e83279);color:white;font-size:1rem;font-weight:700;cursor:pointer;box-shadow:0 10px 28px #e8327950;transition:transform .25s,filter .25s}
+button:hover{transform:translateY(-3px) scale(1.03);filter:brightness(1.08)}
+button:focus-visible{outline:3px solid white;outline-offset:4px}
+.secondary{background:#ffffff18;box-shadow:none}
+.hero-heart{font-size:clamp(4rem,12vw,8rem);filter:drop-shadow(0 0 25px #ff4f91);animation:heartBeat 1.7s ease-in-out infinite}
+@keyframes heartBeat{0%,100%{transform:scale(1) rotate(-4deg)}15%{transform:scale(1.13) rotate(3deg)}30%{transform:scale(1) rotate(-3deg)}45%{transform:scale(1.09) rotate(2deg)}}
+.timeline{border-left:2px solid #ff8eb8;text-align:left;padding-left:25px;margin:8px auto;max-width:610px}
+.event{position:relative;margin:0 0 30px}
+.event:before{content:"";position:absolute;left:-33px;top:5px;width:13px;height:13px;border-radius:50%;background:#ff9cbe;box-shadow:0 0 16px #ff5d9b}
+.event h3{color:#ffc0d7;margin-bottom:7px}
+.event p{font-size:1rem}
+.proposal{background:linear-gradient(135deg,#6d1244aa,#c52d6aaa)}
+.answer{min-height:35px;margin-top:20px;color:#ffd0e1}
+
+
+.date-gate{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at center,#74204f 0,#210719 72%);text-align:center}
+.date-panel{width:min(520px,100%);padding:38px 25px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 22px 70px #0007}
+.date-panel input{width:min(300px,100%);padding:14px 16px;margin:18px 0 8px;border:1px solid #ffffff70;border-radius:12px;background:#ffffffee;color:#321326;font-size:1rem}
+.date-error{min-height:24px;color:#ffd0e1;font:600 .95rem Arial,sans-serif;margin-top:8px}
+.date-gate.hide{display:none}
+
+.start-screen{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at center,#74204f 0,#210719 72%);text-align:center;transition:opacity .5s,visibility .5s}
+.start-screen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.start-panel{width:min(520px,100%);padding:38px 25px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 22px 70px #0007}
+.start-panel .start-heart{font-size:76px;animation:heartBeat 1.7s ease-in-out infinite}
+.start-panel p{margin:0 auto 20px}
+\n.musicbar{position:fixed;right:15px;bottom:15px;z-index:5;background:#2a0b24dd;border:1px solid #ffffff38;border-radius:18px;padding:10px 13px;backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;font:13px Arial,sans-serif}
+.musicbar button{margin:0;padding:9px 13px;font-size:13px}
+.float{position:fixed;bottom:-40px;z-index:-1;pointer-events:none;animation:rise linear forwards;opacity:.75}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+footer{text-align:center;padding:28px 15px;color:#ffc0d7;font-size:.9rem}
+@media(max-width:520px){section{padding:75px 16px}.musicbar{right:10px;bottom:10px}.glass{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!-- Put your own audio file beside this HTML file and name it song.mp3,
+     or change the src below to your file name. -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="date-gate" id="dateGate">
+  <div class="date-panel">
+    <div class="start-heart" aria-hidden="true" style="font-size:64px">💗</div>
+    <div class="eyebrow">A little memory check</div>
+    <h1 style="font-size:clamp(2rem,6vw,3rem)">When Was the First Proposal?</h1>
+    <p>Enter the date of the first proposal to continue. 💌</p>
+    <input id="proposalDate" type="text" inputmode="numeric" autocomplete="off" placeholder="DD/MM/YYYY (e.g. 01/01/2026)" aria-label="Date of first proposal">
+    <div><button id="checkDateBtn" type="button">Continue ❤️</button></div>
+    <p class="date-error" id="dateError" role="alert" aria-live="polite"></p>
+  </div>
+</div>
+
+<div class="start-screen" id="startScreen">
+  <div class="start-panel">
+    <div class="start-heart" aria-hidden="true">💗</div>
+    <div class="eyebrow">A little surprise for you</div>
+    <h1 style="font-size:clamp(2.2rem,7vw,3.5rem)">Enter Our World</h1>
+    <p>Tap below to open the story and play the music. 🎵</p>
+    <button id="enterBtn" type="button">Open Surprise &amp; Play Music ❤️</button>
+  </div>
+</div>
+\n<section id="home">
+  <div class="eyebrow">A small surprise, made with care</div>
+  <div class="hero-heart" aria-hidden="true">💗</div>
+  <h1>A Little Story<br>of Us</h1>
+  <p>Kuch yaadein waqt ke saath aur bhi khaas ho jaati hain…<br>Yeh chhoti si website unhi yaadon ke naam.</p>
+  <button id="openStory">Open My Little Surprise ✨</button>
+  <p style="margin-top:20px;color:#ffc0d7">Made by Arnav </p>
+</section>
+
+<section id="story">
+  <div class="eyebrow">The memories</div>
+  <h2>Our Little Journey ✨</h2>
+  <p>Ek chhoti si mulaqat se shuru hui thi ye kahani. Har pal apni jagah ek pyari yaad ban gaya.</p>
+  <div class="glass">
+    <div class="timeline">
+      <div class="event"><h3>Class 4th–5th 🌸</h3><p>Yahin pehli baar hum mile the. Tab shayad humein nahi pata tha ki ye mulaqat itni yaadgar banegi. Jab to ye bhi nahi pata tha ke pyar hota kya hai.. </p></div>
+      <div class="event"><h3>Class 6th ❤️</h3><p>Mujhe tum achhii lagne lagi thi, lekin ye baat tab sirf mere dil mein thi.</p></div>
+      <div class="event"><h3>Class 10th 💌</h3><p>Hamari baat shuru hui. Woh 20-22 din ke bate bhi mere liye khaas yaadein ban gaye. Mene tum se pahli bar apne dil ke baat kahi </p></div>
+      <div class="event"><h3>Class 12th 🌷</h3><p>Phir se baatein hui, aur tumhara birthday wish karna mujhe aaj bhi yaad hai. Or tumari baate aaj bhi bhot yad aati hai </p></div>
+      <div class="event"><h3>School to College 🎓</h3><p>Waqt badla, school khatam hua, college aaya.  College Start hone ke Kucch dino ke bad fir kuch humare bicch misunderstanding huye fir tume baate karna band kar dya . Mene to soccha tha bass humari Story per yhi Full Stop(.) lag gya but aab tumara dubara message dek kar bhot Khushi huye </p></div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Something from the heart</div>
+  <h2>Ek Baat Kehni Thi… 💗</h2>
+  <div class="glass">
+    <p>Mera Baccha ,<br><br>
+    Pata nahi hamari kahani ka future kya hoga, lekin tum meri life ki ek special memory ho.<br><br>
+    Itne saalon mein bahut kuch badla—school, college aur waqt. Main bas itna kehna chahta hoon ki tum mujhe achhi lagti ho, aur main tumhe aur achhe se jaana chahta hoon.<br><br>
+    Agar tum bhi aisa feel karti ho, toh mujhe khushi hogi. Aur agar nahi, toh main tumhare decision ki respect karunga.</p>
+  </div>
+</section>
+
+<section class="proposal">
+  <div class="eyebrow">One honest question</div>
+  <h1>Would You Like<br>to Give This a Chance? 💗</h1>
+  <div class="glass">
+    <p style="font-size:1.25rem">Kya tum mujhe ek chance dena chahogi, taaki hum ek-dusre ko aur achhe se jaan sakein?</p>
+    <div style="margin-top:22px">
+      <button id="yesBtn">Yes ❤️</button>
+      <button class="secondary" id="laterBtn">Mujhe Thoda Time Chahiye 🌸</button>
+    </div>
+    <h2 class="answer" id="answer" aria-live="polite"></h2>
+    <p id="message" aria-live="polite"></p>
+  </div>
+</section>
+
+<footer>Made with ❤️ by Arnav  · A little story, shared respectfully.</footer>
+
+<div class="musicbar">
+  <span id="musicStatus">Music ready</span>
+  <button id="musicToggle" type="button">Play music ♪</button>
+</div>
+
+<script>
+const audio = document.getElementById('bgMusic');
+const musicStatus = document.getElementById('musicStatus');
+const musicToggle = document.getElementById('musicToggle');
+
+async function playMusic(){
+  try {
+    await audio.play();
+    musicStatus.textContent = 'Now playing ♪';
+    musicToggle.textContent = 'Pause music';
+  } catch (err) {
+    musicStatus.textContent = 'Tap Play music';
+    musicToggle.textContent = 'Play music ♪';
+  }
+}
+function pauseMusic(){
+  audio.pause();
+  musicStatus.textContent = 'Music paused';
+  musicToggle.textContent = 'Play music ♪';
+}
+musicToggle.addEventListener('click', () => audio.paused ? playMusic() : pauseMusic());
+
+document.getElementById('enterBtn').addEventListener('click', async () => {
+  const startScreen = document.getElementById('startScreen');
+  try {
+    audio.currentTime = 0;
+    await audio.play(); // Called directly from the visitor's click for Chrome permission.
+    musicStatus.textContent = 'Now playing ♪';
+    musicToggle.textContent = 'Pause music';
+  } catch (error) {
+    musicStatus.textContent = 'Tap Play music';
+    musicToggle.textContent = 'Play music ♪';
+    alert('Music start nahi hua. Check karein ki song.mp3, index.html ke same folder mein hai.');
+  }
+  startScreen.classList.add('hide');
+});
+
+
+document.getElementById('openStory').addEventListener('click', () => {
+  // Browsers generally require a user gesture before audible music can play.
+  playMusic();
+  document.getElementById('story').scrollIntoView({behavior:'smooth'});
+});
+
+function addHearts(count=24){
+  for(let i=0;i<count;i++){
+    const heart=document.createElement('span');
+    heart.className='float';
+    heart.textContent=['💗','💕','❤️','✨'][Math.floor(Math.random()*4)];
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=(16+Math.random()*22)+'px';
+    heart.style.animationDuration=(5+Math.random()*4)+'s';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),9500);
+  }
+}
+setInterval(()=>addHearts(1),1100);
+
+document.getElementById('yesBtn').addEventListener('click',()=>{
+  document.getElementById('answer').textContent='Thank you for being honest with me ❤️';
+  document.getElementById('message').textContent='I’m glad. Let’s take things one step at a time.';
+  addHearts(35);
+  sendWhatsAppResponse('Yes ❤️');
+});
+document.getElementById('laterBtn').addEventListener('click',()=>{
+  document.getElementById('answer').textContent='Of course 🌸';
+  document.getElementById('message').textContent='Take all the time you need. Your comfort and decision matter, and there is no pressure.';
+  sendWhatsAppResponse('Mujhe Thoda Time Chahiye 🌸');
+});
+
+// First proposal date check. The correct date is 27 August 2024.
+document.getElementById('checkDateBtn').addEventListener('click', () => {
+  const enteredDate = document.getElementById('proposalDate').value.trim();
+  const error = document.getElementById('dateError');
+
+  if (enteredDate === '27/08/2024' || enteredDate === '27-08-2024') {
+    error.textContent = '';
+    document.getElementById('dateGate').classList.add('hide');
+  } else {
+    error.textContent = 'Date is not correct. Please try again.';
+  }
+});
+
+// Opens WhatsApp with the selected response already typed.
+// The recipient still needs to press Send in WhatsApp.
+function sendWhatsAppResponse(response) {
+  const phoneNumber = '919761363686';
+  const message = 'Her response on the website: ' + response;
+  const whatsappUrl = 'https://wa.me/' + phoneNumber + '?text=' + encodeURIComponent(message);
+  window.open(whatsappUrl, '_blank');
+}
+
+</script>
+</body>
+</html>
