@@ -237,7 +237,7 @@ document.getElementById('proposalDate').addEventListener('keydown', (event) => {
 // The recipient must press Send manually.
 function sendWhatsAppResponse(response) {
   const phoneNumber = '919761363686';
-  const message = 'Her response on the website: ' + response;
+  const message = 'Her reply: ' + response;
   const whatsappUrl = 'https://wa.me/' + phoneNumber + '?text=' + encodeURIComponent(message);
   window.open(whatsappUrl, '_blank');
 }
